@@ -1,0 +1,2 @@
+# SMART-HOSTEL-ROOM-ALLOCATION-AND-OCCUPANCY-MANAGEMENT-SYSTEM-BASED-ON-STUDENT-PREFERENCES
+Managing hostel room allocation is a challenging task for educational institutions due to the increasing number of students, limited room availability, and diverse accommodation preferences. Traditional manual allocation methods are time-consuming, prone to errors, and often result in unfair room assignments.
